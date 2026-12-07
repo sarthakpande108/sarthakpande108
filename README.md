@@ -4,11 +4,13 @@
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:2563eb&height=150&section=header&text=GenAI%20Engineering&fontSize=34&fontColor=ffffff&animation=fadeIn" alt="GenAI Engineering banner" width="100%" />
 </p>
 
-**🧠 GenAI Engineer | Multi-Agent Systems · RAG Evaluation · Python Backend Engineering**
+**Backend AI / GenAI Engineer · Multi-Agent Systems (A2A/MCP), RAG Observability & Python Infrastructure**
+
+Pune, India
 
 I engineer enterprise GenAI workflows across multi-agent orchestration, retrieval systems, document intelligence, and automated presentation generation. My current work at Cognizant focuses on domain-specific conversational AI and RFP/proposal intelligence, with an emphasis on retrieval quality, evaluation, and workflow automation.
 
-[LinkedIn](https://www.linkedin.com/in/sarthak-pande-1435a1229) · [GitHub](https://github.com/sarthakpande108) · [Portfolio](https://github.com/sarthakpande108)
+[LinkedIn](https://www.linkedin.com/in/sarthak-pande-1435a1229) · [GitHub](https://github.com/sarthakpande108) · [Portfolio](https://sarthakpande-portfolio.vercel.app/)
 
 ---
 
