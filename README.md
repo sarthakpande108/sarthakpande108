@@ -47,22 +47,23 @@ I engineer enterprise GenAI workflows across multi-agent orchestration, retrieva
 - Generated branded PPTX design templates and incorporated selected client images programmatically.
 - Reduced design turnaround from **days to minutes**.
 
-## 🧪 Open-source project
+## Featured repositories
 
-### 📦 [embedding-drift-lib](https://github.com/sarthakpande108/embedding-drift-lib) · [PyPI](https://pypi.org/project/embedding-drift-lib/)
+### [embedding-drift-lib](https://github.com/sarthakpande108/embedding-drift-lib) · [PyPI](https://pypi.org/project/embedding-drift-lib/)
 
-A lightweight Python library for detecting embedding distribution and coverage shifts in RAG systems, without external services or API keys.
+A Python library for monitoring RAG embedding populations with RBF-kernel MMD, permutation testing, Wasserstein analysis, and retrieval-coverage diagnostics. Includes adaptive sampling and a drop-in embedding monitor.
 
-- Uses PCA projection (1,536 dimensions to approximately 50), RBF-kernel Maximum Mean Discrepancy (MMD), per-dimension Wasserstein distance, coverage-gap analysis, and 200-iteration permutation testing.
-- Implements severity classification, adaptive sampling, and a drop-in embedding wrapper.
-- Diagnoses model drift, query shifts, and stale vector data without requiring changes to an existing RAG pipeline.
+### [genai-trading-engine](https://github.com/sarthakpande108/genai-trading-engine)
 
-## ⚙️ Additional project
+An AI-assisted Indian equity research and paper-trading system. Separates deterministic market features, backtesting, portfolio accounting, and risk checks from LLM-generated explanations. Live broker order placement is not implemented.
 
-### ✍️ Autonomous Content Agent — [GitHub](https://github.com/sarthakpande108/Linkedin-Automation)
+### [Railmate](https://github.com/sarthakpande108/Railmate) · [Live app](https://railmate-pi.vercel.app/)
 
-- Built a multi-agent LangGraph workflow with specialized scraping, ranking, writing, and publishing agents.
-- Combined LLM-based relevance scoring with heuristic ranking, an email-based human approval gate, and LangSmith tracing.
+A speed-first Indian train journey preparation PWA with train search, fresh availability enquiry, saved journey details, and an official IRCTC handoff. It does not submit bookings or payments.
+
+### [KTMantra](https://github.com/sarthakpande108/ktmantra) · [Live app](https://ktmantra.vercel.app/)
+
+A document-grounded knowledge-transfer assistant that uses RAG for project Q&A and guides onboarding through structured, section-by-section learning.
 
 ## 🛠️ Technical skills
 
